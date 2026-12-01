@@ -10,7 +10,7 @@ University of Electronic Science and Technology of China
 
 <sup>\*</sup>Equal contribution &nbsp;&nbsp; <sup>†</sup>Corresponding author
 
-*Under review at AAAI 2027*
+*Preprint, 2026*
 
 [![Project Page](https://img.shields.io/badge/Project-Page-1d4ed8)](https://yuchenwu73.github.io/geobox-r1/)
 [![Model](https://img.shields.io/badge/%F0%9F%A4%97-GeoBox--R1-ffc107)](https://huggingface.co/yuchenwu73/GeoBox-R1)

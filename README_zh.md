@@ -10,7 +10,7 @@ Chenxi Lan\*, Yuchen Wu\*, Minghang Zhou, Tianyu Li, Zhihao Qiu, Guoqing Wang<su
 
 <sup>\*</sup>共同第一作者 &nbsp;&nbsp; <sup>†</sup>通讯作者
 
-*AAAI 2027 投稿中*
+*2026 年预印本*
 
 [![项目主页](https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE-%E4%B8%BB%E9%A1%B5-1d4ed8)](https://yuchenwu73.github.io/geobox-r1/)
 [![模型](https://img.shields.io/badge/%F0%9F%A4%97-GeoBox--R1-ffc107)](https://huggingface.co/yuchenwu73/GeoBox-R1)
