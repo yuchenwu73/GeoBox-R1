@@ -4,13 +4,13 @@
 
 # GeoBox-R1: Curriculum-Guided SFT and Geometric RL for Unified Box-Level Remote Sensing Visual Grounding
 
-Chenxi Lan\*, Yuchen Wu\*, Minghang Zhou, Tianyu Li, Zhihao Qiu, Guoqing Wang<sup>†</sup>
+Yuchen Wu\*, Chenxi Lan\*, Minghang Zhou, Tianyu Li, Zhihao Qiu, Guoqing Wang<sup>†</sup>
 
 University of Electronic Science and Technology of China
 
 <sup>\*</sup>Equal contribution &nbsp;&nbsp; <sup>†</sup>Corresponding author
 
-*Preprint, 2026*
+Preprint, 2026 · Submitted to [ICME 2027](https://2027.ieeeicme.org/)
 
 [![Project Page](https://img.shields.io/badge/Project-Page-1d4ed8)](https://yuchenwu73.github.io/geobox-r1/)
 [![Model](https://img.shields.io/badge/%F0%9F%A4%97-GeoBox--R1-ffc107)](https://huggingface.co/yuchenwu73/GeoBox-R1)
@@ -270,11 +270,11 @@ with the demo. See [`demo/README.md`](demo/README.md) for GPU/port options.
 @misc{geoboxr1,
   title  = {GeoBox-R1: Curriculum-Guided SFT and Geometric RL for
             Unified Box-Level Remote Sensing Visual Grounding},
-  author = {Lan, Chenxi and Wu, Yuchen and Zhou, Minghang and
+  author = {Wu, Yuchen and Lan, Chenxi and Zhou, Minghang and
             Li, Tianyu and Qiu, Zhihao and Wang, Guoqing},
   year   = {2026},
   url    = {https://yuchenwu73.github.io/geobox-r1/},
-  note   = {Preprint}
+  note   = {Preprint, submitted to {ICME} 2027}
 }
 ```
 

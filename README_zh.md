@@ -4,13 +4,13 @@
 
 # GeoBox-R1：面向统一框级遥感视觉定位的课程式监督微调与几何强化学习
 
-Chenxi Lan\*, Yuchen Wu\*, Minghang Zhou, Tianyu Li, Zhihao Qiu, Guoqing Wang<sup>†</sup>
+Yuchen Wu\*, Chenxi Lan\*, Minghang Zhou, Tianyu Li, Zhihao Qiu, Guoqing Wang<sup>†</sup>
 
 电子科技大学
 
 <sup>\*</sup>共同第一作者 &nbsp;&nbsp; <sup>†</sup>通讯作者
 
-*2026 年预印本*
+2026 年预印本 · 已投稿 [ICME 2027](https://2027.ieeeicme.org/)
 
 [![项目主页](https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE-%E4%B8%BB%E9%A1%B5-1d4ed8)](https://yuchenwu73.github.io/geobox-r1/)
 [![模型](https://img.shields.io/badge/%F0%9F%A4%97-GeoBox--R1-ffc107)](https://huggingface.co/yuchenwu73/GeoBox-R1)
@@ -261,11 +261,11 @@ GPU 与端口等选项见 [`demo/README.md`](demo/README.md)。
 @misc{geoboxr1,
   title  = {GeoBox-R1: Curriculum-Guided SFT and Geometric RL for
             Unified Box-Level Remote Sensing Visual Grounding},
-  author = {Lan, Chenxi and Wu, Yuchen and Zhou, Minghang and
+  author = {Wu, Yuchen and Lan, Chenxi and Zhou, Minghang and
             Li, Tianyu and Qiu, Zhihao and Wang, Guoqing},
   year   = {2026},
   url    = {https://yuchenwu73.github.io/geobox-r1/},
-  note   = {Preprint}
+  note   = {Preprint, submitted to {ICME} 2027}
 }
 ```
 
